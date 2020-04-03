@@ -1,7 +1,8 @@
 **1. Make your amazing pixel image in Piskel -> piskelapp.com**
+
 **2. Download the .C file from Piskel **
 
-![](https://imgur.com/A2QdEMN)
+![](https://ibb.co/1ZMWML3)
 
 **3. The .c file will look as below. You will just need the 20x20 array below. So go ahead and remove everything else.**
 
