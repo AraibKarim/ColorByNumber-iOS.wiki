@@ -65,8 +65,8 @@
 **5. Add "[" at the start and at the end "]". Now we must cover each element with "" as well. The easy way is to search & replace in the whole document**
 **Example:** 
 1. search **0x** and replace it with **"0x**.
-2. similarly search the character -> **,** and replace it with **",**
-3. Add  -> **"** to the last element.
+2. similarly search the character: **,** and replace it with **",**
+3. Add another **"** to the last element.
 
 **6. The final json file:**
 
