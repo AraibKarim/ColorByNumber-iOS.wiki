@@ -1,5 +1,4 @@
-**NOTE: **
-1. The most crucial thing is that you need an array which contains hex colors code in a json file and that its. Doesn't matter if you use Piskel or any other pixel drawing tool.
+****Note:**** The most crucial thing is that you need an array which contains hex colors code in a json file and that its. Doesn't matter if you use Piskel or any other pixel drawing tool.
 
 
 Steps:
